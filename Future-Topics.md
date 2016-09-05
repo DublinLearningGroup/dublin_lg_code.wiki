@@ -2,7 +2,8 @@ Here is a list of topics we intend to cover over the next few meetings and peopl
 
 * Reproducible Research (Mick and Dave)
 * Selling a Model to Management (everyone)
-* Correspondence Analysis (Peter I hope but not confirmed)
+* Correspondence Analysis (Peter)
+* Kalman Filtering (Peter)
 * Fourier Analysis (Paddy)
 * Time Series Analysis (Mick)
 * Geospatial Analysis and QGIS (Mick and Dave)
