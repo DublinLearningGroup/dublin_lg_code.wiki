@@ -1,7 +1,5 @@
 Here is a list of topics we intend to cover over the next few meetings and people who are willing to discuss it and show it to the rest of us.
 
-# Topics of Interest
-
 ## Geospatial Analysis and QGIS
 * Spatial Joins and feature engineering
 * QGIS / PostGIS
